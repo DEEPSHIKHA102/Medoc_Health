@@ -133,7 +133,7 @@ CANCELLED or NO_SHOW → Slot capacity freed
 
 See [API_DESIGN.md](docs/API_DESIGN.md) for complete documentation.
 
-## 🧠 Algorithm Details
+## Algorithm Details
 
 ### Prioritization Logic
 
@@ -257,7 +257,7 @@ npm run simulate
 }
 ```
 
-## 🛠️ Evaluation Criteria Met
+##  Evaluation Criteria Met
 
 ** Quality of Algorithm Design**
 - Sophisticated multi-factor prioritization
@@ -284,12 +284,12 @@ npm run simulate
 - Priority ordering design decisions
 - Production deployment considerations
 
-## 📚 Documentation
+## Documentation
 
 - [API_DESIGN.md](docs/API_DESIGN.md) - Complete API specification with all endpoints
 - [ALGORITHM_DOCUMENTATION.md](docs/ALGORITHM_DOCUMENTATION.md) - Detailed algorithm design, edge cases, and trade-offs
 
-## 🔄 Production Deployment Considerations
+## Production Deployment Considerations
 
 1. **Persistence Layer**: Replace in-memory Maps with PostgreSQL
 2. **Locking**: Implement row-level locking for concurrent access
@@ -300,7 +300,7 @@ npm run simulate
 7. **Retry Logic**: Handle transient failures
 8. **Audit Trail**: Log all token operations for compliance
 
-## 🧪 Testing
+##  Testing
 
 Current: Simulation-based testing
 Future: Add unit tests, integration tests, and load testing
@@ -309,7 +309,7 @@ Future: Add unit tests, integration tests, and load testing
 
 This project is part of the Medoc Health backend internship assignment.
 
-## 👥 Authors
+##  Authors
 
 - Backend Intern - Medoc Health
 
